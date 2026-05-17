@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', 
+    Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: #f0f8ff;
+}
+nav{
+    background-color: #000000d3;
+    color: #f0f8ff;
+    padding-block: 20px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    align-items: center;
+    margin: 0 auto;
+}
+footer{
+    padding: 20px;
+    background-color: black;
+    color: #f0f8ff;
+    text-align: center;
+    font-size: 20px;
+   margin-top: 40px;
+}
+.search input, button{
+    padding:5px 10px;
+    
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+}
+.search button{
+    cursor: pointer;
+    border-radius: 0 3px 3px 0;
+    background-color: #b8870b;
+    transition: all .2s;
+}
+.search button:hover{
+    background-color:#ffff00c7;
+}
+.search input{
+    border-radius: 3px 0 0 3px;
+    outline: none;
+}
+/*main section*/
+main{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+main section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 78vh;
+}
+.movie-container{
+    display: flex;
+    justify-content: center;
+    background: #f0f8ff;
+    box-shadow: 0 0 10px #ccc;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+}
+.movie-info{
+    padding-inline: 15px;
+}
+.movie-info h2{
+    text-align: center;
+    font-size: 30px;
+}
+.movie-info h2+p{
+    text-align: center;
+}
+.movie-info .m-genre{
+    display: flex;
+    margin-block: 10px;
+    justify-content: center;
+}
+.movie-info .m-genre p{
+    background: #b8870b;
+    color: #f0f8ff;
+
+    padding: 5px 10px;
+    font-weight: 700;
+    margin-inline:10px ;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.movie-info p{
+    font-size: 15px;
+    margin-block: 15px;
+    line-height: 30px;
+
+}
+@media  screen and (max-width:950px) {
+    .movie-container{
+        flex-direction: column;
+    }
+    .movie-poster img{
+        width: 100%;
+        height: fit-content;
+    }
+    .movie-info{
+        padding-inline: 30px;
+    }
+ 
+}
